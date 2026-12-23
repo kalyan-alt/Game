@@ -1,0 +1,6 @@
+{
+  "JavaHomePath": "jdk-23",
+  "MainClass": "org.example.Main",
+  "ClassPaths": ["classes"],
+  "ModulesPaths": ["modules/javafx-base-23.jar"]
+}
